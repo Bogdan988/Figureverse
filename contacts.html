@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Фігурки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo.jpeg" class="logo" alt="logo">
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="delivery.html">Доставка</a>
+            <a href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>Зв'яжіться з нами</h2>
+            <p class="subtitle">Маєте питання — напишіть нам, і ми відповімо найближчим часом.</p>
+
+            <form class="contact-form" action="#" method="post">
+                <div>
+                    <label for="name">Ваше ім'я</label>
+                    <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div>
+                    <label for="phone">Телефон (необов'язково)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+38 (0__) ___-__-__">
+                </div>
+
+                <div>
+                    <label for="subject">Тема звернення</label>
+                    <input type="text" id="subject" name="subject" placeholder="Наприклад: питання про замовлення">
+                </div>
+
+                <div>
+                    <label for="message">Повідомлення</label>
+                    <textarea id="message" name="message" placeholder="Опишіть ваше питання..." required></textarea>
+                </div>
+
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="foot">
+            <div class="contacts">
+            <h2>Контакти</h2>
+            <p>Тел. +38 000 000 00 00</p>
+            <p>Email. shop.ua@gmail.com</p>
+        </div>
+        <div class="adress">
+            <h2>Адреси</h2>
+            <p>м. Київ, вул. Хрещатик 15, офіс 2</p>
+            <p>м. Львів, просп. Миру 10</p>
+        </div>
+        </div>
+        <p class="down">&copy;2026. Всі права захищено.</p>
+    </footer>
+</body>
+</html>
